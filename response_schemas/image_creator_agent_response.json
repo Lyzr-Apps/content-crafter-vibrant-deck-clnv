@@ -1,0 +1,28 @@
+{
+  "agent_name": "Image Creator Agent",
+  "agent_id": "6997cf6eea437a36da81633a",
+  "description": "Generates a high-quality, professional image that visually complements the generated LinkedIn post content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "image_description": "string",
+    "visual_style": "string",
+    "color_palette": "string",
+    "recommended_alt_text": "string"
+  },
+  "example_response": {
+    "image_description": "Description of the generated image",
+    "visual_style": "The visual style applied to the image",
+    "color_palette": "The color palette used in the image",
+    "recommended_alt_text": "Recommended alt text for accessibility"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

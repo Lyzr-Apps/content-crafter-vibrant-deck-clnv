@@ -1,0 +1,30 @@
+{
+  "agent_id": "6997cf6eea437a36da81633a",
+  "agent_name": "Image Creator Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "image_description": {
+        "type": "string",
+        "description": "Description of the generated image"
+      },
+      "visual_style": {
+        "type": "string",
+        "description": "The visual style applied to the image"
+      },
+      "color_palette": {
+        "type": "string",
+        "description": "The color palette used in the image"
+      },
+      "recommended_alt_text": {
+        "type": "string",
+        "description": "Recommended alt text for accessibility"
+      }
+    },
+    "required": ["image_description", "visual_style", "color_palette", "recommended_alt_text"],
+    "additionalProperties": false
+  }
+}

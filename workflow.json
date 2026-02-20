@@ -1,0 +1,75 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input (Topic, Tone, Length)",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "post_writer_agent",
+        "type": "Agent",
+        "label": "Post Writer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6997cf6db750be5d2dde15ea"
+      },
+      {
+        "id": "image_creator_agent",
+        "type": "Agent",
+        "label": "Image Creator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6997cf6eea437a36da81633a"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "LinkedIn Post + Image Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "post_writer_agent"
+      },
+      {
+        "source": "post_writer_agent",
+        "target": "image_creator_agent"
+      },
+      {
+        "source": "image_creator_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6997cf6db750be5d2dde15ea",
+      "name": "Post Writer Agent",
+      "description": "Generates engaging, platform-optimized LinkedIn post copy with hooks, storytelling, hashtags, and CTAs based on user's topic and tone preferences",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.75,
+      "top_p": 0.95,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "agent_id": "6997cf6eea437a36da81633a",
+      "name": "Image Creator Agent",
+      "description": "Generates a high-quality, professional image that visually complements the generated LinkedIn post content",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "image_output_config": {
+        "model": "dall-e-3",
+        "credential_id": "lyzr_openai"
+      },
+      "voice_config": null,
+      "file_output": false
+    }
+  ]
+}

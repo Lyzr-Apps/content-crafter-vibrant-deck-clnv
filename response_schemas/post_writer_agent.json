@@ -1,0 +1,38 @@
+{
+  "agent_id": "6997cf6db750be5d2dde15ea",
+  "agent_name": "Post Writer Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "post_content": {
+        "type": "string",
+        "description": "The generated LinkedIn post text with formatting"
+      },
+      "hook": {
+        "type": "string",
+        "description": "The opening hook/first line of the post"
+      },
+      "hashtags": {
+        "type": "string",
+        "description": "Relevant hashtags for the post"
+      },
+      "character_count": {
+        "type": "number",
+        "description": "Total character count of the post"
+      },
+      "tone_used": {
+        "type": "string",
+        "description": "The tone applied to the post"
+      },
+      "engagement_tip": {
+        "type": "string",
+        "description": "A tip for maximizing engagement with this post"
+      }
+    },
+    "required": ["post_content", "hook", "hashtags", "character_count", "tone_used", "engagement_tip"],
+    "additionalProperties": false
+  }
+}

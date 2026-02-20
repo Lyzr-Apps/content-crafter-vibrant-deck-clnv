@@ -1,0 +1,24 @@
+{
+  "agent_name": "Post Writer Agent",
+  "agent_id": "6997cf6db750be5d2dde15ea",
+  "description": "Generates engaging, platform-optimized LinkedIn post copy with hooks, storytelling, hashtags, and CTAs based on user's topic and tone preferences",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_content": "string",
+    "hook": "string",
+    "hashtags": "string",
+    "character_count": "number",
+    "tone_used": "string",
+    "engagement_tip": "string"
+  },
+  "example_response": {
+    "post_content": "The generated LinkedIn post text with formatting",
+    "hook": "The opening hook/first line of the post",
+    "hashtags": "Relevant hashtags for the post",
+    "character_count": 0,
+    "tone_used": "The tone applied to the post",
+    "engagement_tip": "A tip for maximizing engagement with this post"
+  }
+}
